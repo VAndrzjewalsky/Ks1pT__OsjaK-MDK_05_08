@@ -34,10 +34,7 @@
               <div class="input-group" style="width: 130px;">
                 <button class="btn btn-outline-secondary btn-sm" @click="changeCount({ id: item.id, cnt: item.cnt - 1 })" :disabled="item.cnt === 1">-</button>
                 <span class="input-group-text bg-white">{{ item.cnt }}</span>
-                <button 
-                  class="btn btn-outline-secondary btn-sm" 
-                  @click="changeCount({ id: item.id, cnt: item.cnt + 1 })"
-                >+</button>
+                <button class="btn btn-outline-secondary btn-sm" @click="changeCount({ id: item.id, cnt: item.cnt + 1 })">+</button>
               </div>
             </td>
             <td>{{ item.price * item.cnt }} ₽</td>
